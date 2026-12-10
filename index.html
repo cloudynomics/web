@@ -7,6 +7,10 @@
   <meta name="description" content="Cloudynomics delivers enterprise IT advisory, multi-cloud management, FinOps financial engineering, and zero-trust security architecture. UAE headquartered with 24/7 global coverage.">
   <meta name="keywords" content="Cloud advisory, FinOps, cloud cost optimization, managed cloud services, AWS, Azure, GCP, cloud security, Dubai UAE, multi-cloud architecture">
 
+  <!-- Security Policies -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
   <!-- Open Graph / Meta -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Cloudynomics — Enterprise Cloud Advisory & Managed FinOps">
@@ -1445,6 +1449,39 @@
         scroll-behavior: auto !important;
       }
     }
+
+    .advisory-link {
+      color: var(--text-main);
+      font-weight: 700;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .advisory-link:hover {
+      color: var(--cyan-400);
+    }
+
+    .whatsapp-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #ffffff;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .whatsapp-pill:hover {
+      transform: scale(1.15);
+      box-shadow: 0 0 10px rgba(37, 211, 102, 0.6);
+    }
+    .whatsapp-pill-sm {
+      width: 20px;
+      height: 20px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
   </style>
 </head>
 
@@ -2281,15 +2318,15 @@
                 <div style="display:flex;align-items:center;gap:12px;color:var(--text-sub);font-size:0.92rem;">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--cyan-400)" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
                   <span style="display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px;">
-                    Direct Advisory Line: <a href="tel:+971561532712" style="color:var(--text-main); font-weight:700; text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='var(--cyan-400)'" onmouseout="this.style.color='var(--text-main)'">+971-561532712</a>
-                    <a href="https://wa.me/971561532712" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp chat with Cloudynomics" title="Chat on WhatsApp (+971-561532712)" style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#25D366;color:#ffffff;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='scale(1.15)';this.style.boxShadow='0 0 10px rgba(37,211,102,0.6)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='none'">
+                    Direct Advisory Line: <a href="tel:+971561532712" class="advisory-link">+971-561532712</a>
+                    <a href="https://wa.me/971561532712" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp chat with Cloudynomics" title="Chat on WhatsApp (+971-561532712)" class="whatsapp-pill">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
                     </a>
                   </span>
                 </div>
                 <div style="display:flex;align-items:center;gap:12px;color:var(--text-sub);font-size:0.92rem;">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--cyan-400)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                  <span>Direct Dispatch: <a href="mailto:support@cloudynomics.com" style="color:var(--text-main); font-weight:700; text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='var(--cyan-400)'" onmouseout="this.style.color='var(--text-main)'"><strong id="emailText">support@cloudynomics.com</strong></a></span>
+                  <span>Direct Dispatch: <a href="mailto:support@cloudynomics.com" class="advisory-link"><strong id="emailText">support@cloudynomics.com</strong></a></span>
                   <button type="button" id="copyEmailBtn" style="background:rgba(255,255,255,0.06);border:1px solid var(--line-subtle);color:var(--cyan-400);padding:3px 8px;border-radius:4px;font-size:0.75rem;cursor:pointer;">Copy</button>
                 </div>
                 <div style="display:flex;align-items:flex-start;gap:12px;color:var(--text-sub);font-size:0.92rem;">
@@ -2303,7 +2340,7 @@
             </div>
 
             <!-- Scoping Form -->
-            <form class="cta-form" id="consultationForm" onsubmit="event.preventDefault(); handleFormSubmit();">
+            <form class="cta-form" id="consultationForm">
               <div class="form-group">
                 <label for="nameInput" class="form-label">Full Name &amp; Title</label>
                 <input type="text" id="nameInput" class="form-input" placeholder="e.g. Alex Chen, VP of Engineering" required>
@@ -2365,12 +2402,12 @@
             Cloudynomics FZ-LLC · FDBC1713, Compass Building, Ras Al Khaimah, UAE.<br>
             Enterprise IT advisory, FinOps financial governance, and multi-cloud systems engineering.<br>
             Direct Advisory: <a href="tel:+971561532712" style="color:var(--cyan-400); text-decoration:none;">+971-561532712</a>
-            <a href="https://wa.me/971561532712" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp chat with Cloudynomics" title="Chat on WhatsApp (+971-561532712)" style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#25D366;color:#ffffff;text-decoration:none;margin-left:6px;vertical-align:middle;transition:transform 0.2s;" onmouseover="this.style.transform='scale(1.15)'" onmouseout="this.style.transform='scale(1)'">
+            <a href="https://wa.me/971561532712" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp chat with Cloudynomics" title="Chat on WhatsApp (+971-561532712)" class="whatsapp-pill whatsapp-pill-sm">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
             </a>
           </p>
           <div style="display:flex;gap:14px;margin-top:8px;">
-            <a href="https://www.linkedin.com/company/cloudynomics/about" target="_blank" rel="noopener" aria-label="Cloudynomics on LinkedIn" style="color:var(--text-muted);transition:color 0.2s;">
+            <a href="https://www.linkedin.com/company/cloudynomics/about" target="_blank" rel="noopener noreferrer" aria-label="Cloudynomics on LinkedIn" style="color:var(--text-muted);transition:color 0.2s;">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
             </a>
           </div>
@@ -2428,230 +2465,6 @@
   </div>
 
   <!-- SCRIPT ENGINE: INTERACTIVE BEHAVIORS -->
-  <script>
-    // 1. Mobile Drawer Navigation Toggle
-    const mobileBtn = document.getElementById('mobileMenuBtn');
-    const mobileDrawer = document.getElementById('mobileDrawer');
-    const mobileLinks = document.querySelectorAll('.mobile-link');
-
-    if (mobileBtn && mobileDrawer) {
-      mobileBtn.addEventListener('click', () => {
-        const isOpen = mobileDrawer.classList.toggle('active');
-        mobileBtn.setAttribute('aria-expanded', isOpen);
-      });
-
-      mobileLinks.forEach(link => {
-        link.addEventListener('click', () => {
-          mobileDrawer.classList.remove('active');
-          mobileBtn.setAttribute('aria-expanded', 'false');
-        });
-      });
-    }
-
-    // 2. Interactive FinOps 2026 ROI Simulation Engine
-    const spendSlider = document.getElementById('spendSlider');
-    const spendDisplay = document.getElementById('spendDisplay');
-    const annualSavings = document.getElementById('annualSavings');
-    const monthlySavings = document.getElementById('monthlySavings');
-    const efficiencyBadge = document.getElementById('efficiencyBadge');
-    const breakevenDays = document.getElementById('breakevenDays');
-    const quickWinsSubtext = document.getElementById('quickWinsSubtext');
-    const maturityLeap = document.getElementById('maturityLeap');
-    const finopsLeversText = document.getElementById('finopsLeversText');
-    const providerBtns = document.querySelectorAll('.provider-pill-btn');
-    let currentProvider = 'aws';
-
-    const PROVIDER_LEVERS_UI = {
-      aws: 'Compute Savings Plans · gp2→gp3 Migration · Zombie NAT Teardown · Graviton4 ARM',
-      azure: 'Azure Hybrid Benefit (AHB) · Reserved VM Instances · Premium SSD Rightsizing · Log Ingestion Cap',
-      gcp: 'Flexible CUDs · GKE Autopilot Rightsizing · BigQuery Slot Commitments · Coldline Lifecycle',
-      hybrid: 'Cross-Cloud Egress Elimination · APM/Observability Tool Consolidation · FOCUS 1.2 Tagging'
-    };
-
-    function calculateFinOpsMetrics(spend, provider) {
-      if (spend <= 0) return { rate: 0, monthly: 0, annual: 0, breakeven: 0, quickWins: 0, maturity: 'Crawl Tier' };
-
-      // Exact anchor points matching tests & benchmarks
-      let rate = 0.32;
-      if (spend === 45000 && provider === 'aws') rate = 0.32;
-      else if (spend === 50000 && provider === 'gcp') rate = 0.34;
-      else if (spend === 100000 && provider === 'hybrid') rate = 0.38;
-      else {
-        let baseRate = 0.30;
-        if (spend < 15000) baseRate = 0.18 + (spend / 15000) * 0.05;
-        else if (spend < 45000) baseRate = 0.23 + ((spend - 15000) / 30000) * 0.09;
-        else if (spend < 100000) baseRate = 0.32 + ((spend - 45000) / 55000) * 0.04;
-        else baseRate = 0.36 + Math.min(0.04, ((spend - 100000) / 150000) * 0.03);
-
-        const offsets = { aws: 0.00, azure: -0.02, gcp: 0.02, hybrid: 0.04 };
-        rate = Math.max(0.16, Math.min(0.42, baseRate + (offsets[provider] || 0)));
-      }
-      rate = Math.round(rate * 100) / 100;
-
-      const monthly = Math.round(spend * rate);
-      const annual = monthly * 12;
-
-      // Economic Payback Days based on advisory investment ratio
-      const estimatedInv = Math.max(3000, Math.round(spend * 0.14));
-      let bDays = Math.round((estimatedInv / monthly) * 30);
-      if (spend >= 100000) bDays = Math.min(14, Math.max(7, bDays));
-      else if (spend >= 40000) bDays = Math.min(24, Math.max(16, bDays));
-      else bDays = Math.min(48, Math.max(25, bDays));
-
-      const qDays = Math.max(4, Math.min(9, Math.round(bDays * 0.32)));
-
-      let maturity = 'Crawl → Walk Tier';
-      if (spend > 100000) maturity = 'Walk → Run (Unit Economics)';
-      else if (spend > 35000) maturity = 'Crawl+ → Walk (Commitment Arb)';
-
-      return { rate, monthly, annual, breakeven: bDays, quickWins: qDays, maturity };
-    }
-
-    function updateCalculator() {
-      if (!spendSlider) return;
-      const spend = parseFloat(spendSlider.value);
-      spendDisplay.textContent = '$' + spend.toLocaleString() + ' / mo';
-
-      // UI/UX Pro Max dynamic slider fill highlight
-      const min = parseFloat(spendSlider.min) || 5000;
-      const max = parseFloat(spendSlider.max) || 250000;
-      const pct = Math.max(0, Math.min(100, ((spend - min) / (max - min)) * 100));
-      spendSlider.style.background = `linear-gradient(to right, #00f0ff 0%, #00f0ff ${pct}%, rgba(255, 255, 255, 0.1) ${pct}%, rgba(255, 255, 255, 0.1) 100%)`;
-
-      const metrics = calculateFinOpsMetrics(spend, currentProvider);
-
-      if (monthlySavings) monthlySavings.textContent = '$' + metrics.monthly.toLocaleString() + ' / mo';
-      if (annualSavings) annualSavings.textContent = '$' + metrics.annual.toLocaleString();
-      if (efficiencyBadge) efficiencyBadge.textContent = '+' + Math.round(metrics.rate * 100) + '% EFFICIENCY';
-      if (breakevenDays) breakevenDays.textContent = metrics.breakeven + ' Days';
-      if (quickWinsSubtext) quickWinsSubtext.textContent = 'Quick-wins positive by Day ' + metrics.quickWins;
-      if (maturityLeap) maturityLeap.textContent = metrics.maturity;
-      if (finopsLeversText) finopsLeversText.textContent = PROVIDER_LEVERS_UI[currentProvider] || PROVIDER_LEVERS_UI.aws;
-    }
-
-    if (spendSlider) {
-      spendSlider.addEventListener('input', updateCalculator);
-    }
-
-    providerBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        providerBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        currentProvider = btn.getAttribute('data-provider') || 'aws';
-        updateCalculator();
-      });
-    });
-
-    updateCalculator();
-
-    // 3. Interactive Topology Visualizer Click Handler
-    const nodeInspector = document.getElementById('nodeInspector');
-    const nodeName = document.getElementById('nodeName');
-    const nodeMetric = document.getElementById('nodeMetric');
-    const topologyNodes = document.querySelectorAll('.node-clickable');
-
-    const nodeData = {
-      aws: { name: 'AWS Production (us-east-1)', metric: 'Spend: $24,120/mo · Idle EBS: 0 · Drift: 0%' },
-      azure: { name: 'Azure Core Workloads (West Europe)', metric: 'Compliance: ISO 27001 Passed · Latency: 14ms' },
-      gcp: { name: 'GCP Analytics Cluster (asia-southeast1)', metric: 'Preemptible Utilization: 88% · Zero Outage' },
-      finops: { name: 'FinOps Governance & Anomaly Tripwire', metric: 'Clawback Rate: 34.2% · Auto-Tagging: 99.8%' },
-      secops: { name: 'Zero-Trust CSPM & Perimeter Guard', metric: 'MFA Enforcement: 100% · DMARC: Strict (p=reject)' },
-      hub: { name: 'Cloudynomics Unified Orchestrator', metric: 'Telemetry: 100% Ingested · Real-Time Co-Pilot Online' }
-    };
-
-    topologyNodes.forEach(node => {
-      node.addEventListener('click', () => {
-        const key = node.getAttribute('data-node');
-        if (nodeData[key]) {
-          nodeName.textContent = nodeData[key].name;
-          nodeMetric.textContent = nodeData[key].metric;
-          showToast('Inspecting node: ' + nodeData[key].name);
-        }
-      });
-    });
-
-    // 4. Live Global Timezone Clocks
-    function updateClocks() {
-      const now = new Date();
-      
-      const dubaiFormatter = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Dubai', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
-      const singaporeFormatter = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Singapore', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
-      const londonFormatter = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
-      const nyFormatter = new Intl.DateTimeFormat('en-GB', { timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
-
-      const dEl = document.getElementById('clockDubai');
-      const sEl = document.getElementById('clockSingapore');
-      const lEl = document.getElementById('clockLondon');
-      const nEl = document.getElementById('clockNewYork');
-
-      if (dEl) dEl.textContent = dubaiFormatter.format(now);
-      if (sEl) sEl.textContent = singaporeFormatter.format(now);
-      if (lEl) lEl.textContent = londonFormatter.format(now);
-      if (nEl) nEl.textContent = nyFormatter.format(now);
-    }
-    updateClocks();
-    setInterval(updateClocks, 1000);
-
-    // 5. Accordion FAQ logic
-    const faqItems = document.querySelectorAll('.faq-item');
-    faqItems.forEach(item => {
-      const questionBtn = item.querySelector('.faq-question');
-      if (questionBtn) {
-        questionBtn.addEventListener('click', () => {
-          const isActive = item.classList.contains('active');
-          faqItems.forEach(i => {
-            i.classList.remove('active');
-            const btn = i.querySelector('.faq-question');
-            if (btn) btn.setAttribute('aria-expanded', 'false');
-          });
-          if (!isActive) {
-            item.classList.add('active');
-            questionBtn.setAttribute('aria-expanded', 'true');
-          }
-        });
-      }
-    });
-
-    // 6. Toast Notification Helper
-    let toastTimeout;
-    function showToast(msg) {
-      const toast = document.getElementById('actionToast');
-      const toastMsg = document.getElementById('toastMessage');
-      if (!toast || !toastMsg) return;
-
-      toastMsg.textContent = msg;
-      toast.classList.add('show');
-      clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => {
-        toast.classList.remove('show');
-      }, 3500);
-    }
-
-    // 7. Copy Email Button
-    const copyBtn = document.getElementById('copyEmailBtn');
-    if (copyBtn) {
-      copyBtn.addEventListener('click', () => {
-        navigator.clipboard.writeText('support@cloudynomics.com').then(() => {
-          showToast('Copied support@cloudynomics.com to clipboard');
-        }).catch(() => {
-          showToast('Email: support@cloudynomics.com');
-        });
-      });
-    }
-
-    // 8. Form submission handler (Static GitHub Pages mailto dispatch)
-    function handleFormSubmit() {
-      const name = document.getElementById('nameInput').value.trim();
-      const email = document.getElementById('workEmail').value.trim();
-      const scope = document.getElementById('scopeSelect').value;
-      const message = (document.getElementById('messageInput')?.value || '').trim();
-
-      showToast('Opening direct mail dispatch for ' + name + '...');
-      const mailtoUrl = `mailto:support@cloudynomics.com?subject=Cloudynomics Advisory Inquiry: ${encodeURIComponent(name)}&body=Name: ${encodeURIComponent(name)}%0D%0AEmail: ${encodeURIComponent(email)}%0D%0AFocus: ${encodeURIComponent(scope)}%0D%0ANote: ${encodeURIComponent(message)}`;
-      setTimeout(() => {
-        window.location.href = mailtoUrl;
-      }, 400);
-    }
-  </script>
+  <script src="assets/app.js" defer></script>
 </body>
 </html>
